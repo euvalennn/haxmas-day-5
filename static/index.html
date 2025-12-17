@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="shortcut icon" href="./favicon.ico">
+    <script src="./main.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valen's gift tracker</title>
+  </head>
+  <body>
+    <img
+      src="./assets/christmas-lights.png"
+      alt="Christmas lights"
+      class="christmasLightsLeft decorationImg"
+    />
+    <img
+      src="./assets/christmas-lights.png"
+      alt="Christmas lights"
+      class="christmasLightsRight decorationImg"
+    />
+    <img
+      src="./assets/reindeer.png"
+      alt="Reindeer"
+      class="reindeer decorationImg"
+    />
+    <img
+      src="./assets/christmas-tree.png"
+      alt="Christmas tree"
+      class="christmasTree decorationImg"
+    />
+    <div class="content">
+      <h1>Valen's gift tracker!</h1>
+      <img src="./assets/jolly-glaceon.png" alt="Jolly glaceon" class="pfp" />
+      <p class="subtitle">Tracking gifts since 2025</p>
+      <form id="giftForm">
+        <div class="formSection">
+          <label for="name">Name: </label>
+          <input id="name" type="text" name="name" required />
+        </div>
+        <div class="formSection">
+          <label for="gift">Gift: </label>
+          <input id="gift" type="text" name="gift" required />
+        </div>
+        <div class="formSection btnSection">
+          <input type="submit" value="Submit!" class="submitBtn" />
+        </div>
+      </form>
+      <div id="gifts"></div>
+  </body>
+</html>
